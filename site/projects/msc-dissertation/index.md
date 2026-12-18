@@ -1,43 +1,32 @@
 ---
 date: 2026-08-21
-title: "COMING SOON: MSc Dissertation – Pairing Carers for Home Healthcare Routing and Scheduling"
-meta_description: This summer I will be writing my dissertation for my MSc in Operational Research on exact and heuristic approaches to the synchronization problem as applied to the context of home healthcare 
-post_image: /images/projects/dissertation/lipa_shop.JPG
-image_alt: The shop at Liverpool Institute of Performing Arts
+title: "MSc Dissertation – Pairing Carers for Home Healthcare Routing and Scheduling"
+meta_description: My MSc dissertation involved creating a preliminary step that paired a subset of a home healthcare provider's available caregivers according to daily demand for paired and unpaired visits to simplify downstream routing and scheduling.
+post_image: 
+image_alt: 
 sub_heading: 
 layout: proj
 pinned: true
 tags:
     - projects
-    - combinatorial optimization
+    - integer programming
     - healthcare
 ---
 
 ## Overview
-What this project will ultimately become is still largely unknown; as of writing I've yet to finish exams, let alone begin meeting with my supervisor and conduct initial literature review. The project description is as follows:
+Home Healthcare is a service that provides certain health-related services such as administration of medicines, measurement of vitals, and sanitation to patients in their home. The industry is of increasing societal relevance due to a generally aging population and the trend of greater geographical distance between patients, hospitals, and their family members. The logistics of home healthcare operations are complex: visits may need to occur within specific time windows and be serviced by one or more caregivers with specific qualifications and patient preferences. As with many complex operations, Operations Research can play a crucial role in improving home healthcare operations.
 
-Home healthcare routing and scheduling is the process of planning the daily activities of mobile care workers (nurses, therapists, or aides) to provide medical and social services to patients at their homes. It is a complex logistics challenge that extends the traditional Vehicle Routing Problem with Time Windows by adding constraints unique to healthcare. The process involves two main integrated tasks: Deciding when each patient visit should occur (scheduling) and determining the sequence of visits and the specific path each care worker takes between patients (routing). 
-
-Care managers must account for several real-world restrictions to ensure the plan is both feasible and high-quality
-
-<li>Time Windows: Many medical services (e.g., insulin injections) must happen within specific time frames.</li>
-<li>Skill Matching: Carers must have the specific qualifications or certifications required for each patient's needs.</li>
-<li>Continuity of Care: A goal to ensure patients are seen by the same carer consistently to build trust and improve outcomes.</li>
-<li>Synchronization: Some tasks require two or more carers to arrive at the same location simultaneously (e.g., for lifting a patient).</li>
-<li>Labor Regulations: Schedules must include mandatory breaks and adhere to maximum working hours. </li>
-
-Care providers often have to balance conflicting priorities:
-
-<li>Cost Efficiency: Minimizing total travel distance, fuel consumption, and staff overtime.</li>
-<li>Patient Satisfaction: Reducing waiting times and respecting personal preferences.</li>
-<li>Staff Well-being: Ensuring balanced workloads and minimizing excessive travel or "empty" time</li>
-
-In this project we look at the synchronization problem, where we have to decide which carers to pair for the day to visit all patients who need to be visited by two carers. This is a crucial first step of planning which influences all subsequent steps. We will explore both exact and heuristic approaches to solve the problem.
+The Home Healthcare Routing and Scheduling Problem is a problem in Operations Research literature with the aim of optimizing the assignment of caregivers to visits (scheduling) and the sequencing of each caregivers' visits (routing). It can primarily be seen as an extension of the Vehicle Routing Problem including time windows, synchronization, heterogenous fleets, multiple depots, and specific healthcare-related constraints. The HHRSP can further contain aspects of the Traveling Salesman and Matching Problems, and solution techniques involve everything from universal MIP formulations to decomposed systems of heuristics. My dissertation focused on introducing a preliminary step to an existing Routing and Scheduling heuristic developed by my supervisor. My model pairs a subset of available caregivers on a daily basis, allowing them to be treated as a single entity in the downstream routing and scheduling process and consequently simplifying the process by which caregivers are assigned to visits that require two caregivers to be present. I did this by formulating a multi-objective Mixed-Integer Linear Program with considerations for the geospatial distribution of caregiver assignments relative to that of demand and the shift pattern of caregivers. I also developed a whammy of a data processing script that cleaned some rather unruly data to extract parameters relating to visit demand and caregiver availability, and then implemented the model and generated feasible caregiver assignments for the provided data. These assignments were then implemented in the downstream heuristic for evaluation. 
 
 ## Personal Reflection
-I'm excited for this project. I really like combinatorial problems, especially assignments, so the structure of the problem is exciting. The consideration of actual, operational constraints is always a stimulating challenge, so that's exciting. Mostly, though, I am excited to be doing something that (should) have a positive impact on the community. We'll see how it turns out, but I am quite excited for this one.
+I wish I had done more with this to be quite honest. My conclusion included a laundry list of limitations and suggestions for further work which I had hoped to be able to at least partially explore myself. Instead I spent a significant amount of time in python development hell reworking an initial model and data processing script that did not make the report (though in retrospect documenting the preliminary model in the report may have been worthwhile, if not to the literature then at least to my final marks) to abandon an initial assumption that caregivers all worked full-time shifts. 
 
-## Downloads
+## Further Explorations
 **Written Report (PDF)**
 
-Under Construction (get it, like the image?)
+<a href="/images/projects/dissertation/writtenreport.pdf" target="_blank" rel="noopener">Report PDF
+</a>
+
+**Github**
+
+You can also take a peek at the GitHub repository where all of my madness lived <a href="https://github.com/mpannenkoeken/msc-hhrsp" target="_blank" rel="noopener">here</a>

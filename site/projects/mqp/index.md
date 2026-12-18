@@ -34,10 +34,15 @@ The biggest takeaway and influence of this project was the intense focus placed 
 
 **Written Report (PDF)**
 
-[Report PDF](/images/projects/mqp/MQP_Final_Report.pdf)
 
-This report is also published in WPI's Digital Collection at [this link](https://digital.wpi.edu/concern/student_works/kw52jd35h?locale=en)
+<a href="/images/projects/mqp/MQP_Final_Report.pdf" target="_blank" rel="noopener">Report PDF
+</a>
+
+This report is also published in WPI's Digital Collection at <a href="https://digital.wpi.edu/concern/student_works/kw52jd35h?locale=en" target="_blank" rel="noopener">this link
+</a>
 
 **Poster (PNG)**
 
-Unfortunately, I no longer have access to the original poster. My best resource for that particular artifact is [this screenshot](/images/projects/mqp/mqp_poster.png)
+Unfortunately, I no longer have access to the original poster. My best resource for that particular artifact is the below screenshot
+
+<img src="/images/projects/mqp/mqp_poster.png" style="float: center" alt="Our MQP Poster at or near completion" height="619" width="801">
